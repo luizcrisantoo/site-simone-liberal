@@ -1,0 +1,9 @@
+/* Paleta da Dra. Simone: vinho e caramelo das artes */
+:root {
+  --brand: #8a3a4f; --brand-strong: #732f41; --brand-deep: #582432; --gold: #f3dfc6; --accent: #b9875a; --wine: #36141e; --wine-deep: #250d14;
+  --bg-1: #fcf9fa; --bg-2: #f7eff1; --bg-3: #eedde2; --bg-4: #732f41; --bg-5: #5e2736; --bg-6: #582432; --bg-7: #3b1821;
+  --text: #2a1c20; --text-muted: #5d4b50; --text-on-dark: #fbf8f6; --text-on-dark-muted: #eed9de; --line: #f0e4e7;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
